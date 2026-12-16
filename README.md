@@ -14,7 +14,7 @@
 
 - 🔭 I’m currently a CS student
 
-- 📫 How to reach me **[supratim2005k@gmail.com](https://supratim-portfolio-sigma.vercel.app)**
+- 📫 How to reach me **[Portfolio](https://supratim-portfolio-sigma.vercel.app)**
 
 - 👨‍💻 All of my projects are available at **https://github.com/Supratim158**
 
